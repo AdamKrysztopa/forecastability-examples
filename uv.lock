@@ -1052,7 +1052,7 @@ wheels = [
 
 [[package]]
 name = "dependence-forecastability"
-version = "0.5.0"
+version = "0.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
@@ -1065,9 +1065,9 @@ dependencies = [
     { name = "scipy" },
     { name = "statsmodels" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0c/9c/4482d36b697774c5067cc05f00cf62b0c4b2cdd27f46713e0b9024313910/dependence_forecastability-0.5.0.tar.gz", hash = "sha256:8f7d7a674416872954361be12bc0ed0ec4461c627e0fd9edc39916176a605510", size = 6385191, upload-time = "2026-05-31T11:07:42.221Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/03/62/c502cfbb125555d57d4afacaea8e2dbe43992512ab067c6ba68a4c25a9e6/dependence_forecastability-0.5.1.tar.gz", hash = "sha256:71a5654ac2d9dcc024516e78addb3292e55b5f3d0bea815e259b318f289d1ba3", size = 6394664, upload-time = "2026-06-18T07:21:36.832Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/73/506b40c2a8c2ae52e0d2ef00e5eb22df0e93513cd3287b8eb85ef05c0082/dependence_forecastability-0.5.0-py3-none-any.whl", hash = "sha256:00237c0d5ac49e05775be961f0eb6f77e35beae4b1387b5e4d62a1b7f8b7b015", size = 499599, upload-time = "2026-05-31T11:07:40.811Z" },
+    { url = "https://files.pythonhosted.org/packages/78/bf/a429542273afbd68f009cbde55f73a3a00d6ae315d46e086ff5f2bb96d06/dependence_forecastability-0.5.1-py3-none-any.whl", hash = "sha256:b8b28429f9f718fb2300bf4e68e22a252b87c273600dd6799023f5ee49715c97", size = 523335, upload-time = "2026-06-18T07:21:34.809Z" },
 ]
 
 [[package]]
@@ -1347,7 +1347,7 @@ statsforecast = [
 [package.metadata]
 requires-dist = [
     { name = "darts", marker = "extra == 'darts'", specifier = ">=0.30,<0.36" },
-    { name = "dependence-forecastability", specifier = ">=0.5.0,<0.6" },
+    { name = "dependence-forecastability", specifier = ">=0.5.1,<0.6" },
     { name = "forecastability-examples", extras = ["darts", "mlforecast", "statsforecast", "causal", "agent", "calendar", "dev"], marker = "extra == 'all'" },
     { name = "holidays", marker = "extra == 'calendar'", specifier = ">=0.50,<1" },
     { name = "ipykernel", marker = "extra == 'dev'", specifier = ">=6" },
